@@ -1,0 +1,4 @@
+
+pygame>=2.3.0
+numpy>=2.0.0
+pygame-menu>=4.0.0
